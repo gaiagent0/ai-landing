@@ -37,6 +37,7 @@ export default function Header() {
     { href: "#services", label: t.nav.services },
     { href: "#audience", label: t.nav.solutions },
     { href: "#why-us", label: t.nav.whyUs },
+    { href: "#about", label: t.nav.about },
     { href: "#contact", label: t.nav.contact },
   ];
 
